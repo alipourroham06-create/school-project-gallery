@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6ff">
+  <meta name="description" content="نمایشگاه آنلاین پروژه‌های مدرسه؛ جایی برای دیدن ایده‌ها و دستاوردهای دانش‌آموزان.">
+  <title>پروژه‌خانه | نمایشگاه مدرسه</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="projects.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">✳</span> پروژه‌خانه</a>
+    <nav aria-label="ناوبری اصلی"><a href="#projects">پروژه‌ها</a><a href="#about">درباره</a></nav>
+    <a class="top-link" href="#projects">دیدن پروژه‌ها ←</a>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">● نمایشگاه آنلاین مدرسه</p>
+        <h1>ایده‌های کوچک،<br><span>دنیای بزرگ‌تر.</span></h1>
+        <p class="intro">پروژه‌ها، آزمایش‌ها و خلاقیت‌های مدرسه را اینجا ببینید؛ هر ایده، شروع یک کشف تازه است.</p>
+        <a class="button" href="#projects">گشت‌وگذار در پروژه‌ها <span aria-hidden="true">←</span></a>
+        <p class="motto">✦ کنجکاو باش، بساز، به اشتراک بگذار</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="ring ring-a"></div><div class="ring ring-b"></div>
+        <div class="main-art"><span>🔭</span><strong>کشف‌های تازه</strong><small>از کلاس تا دنیای واقعی</small></div>
+        <div class="sticker sun">☀️</div><div class="sticker plant">🌱</div>
+        <span class="spark spark-a">✳</span><span class="spark spark-b">✦</span>
+      </div>
+      <div class="hero-foot">یادگیری با ساختن <i>•</i> نمایش دستاوردها <i>•</i> الهام از همدیگر</div>
+    </section>
+
+    <section class="gallery" id="projects">
+      <div class="section-head">
+        <div><p class="eyebrow">گالری دانش‌آموزی</p><h2>از ایده تا <span>اثر</span></h2></div>
+        <p>پروژه‌ای را انتخاب کنید و با دنیای فکرهای تازه آشنا شوید.</p>
+      </div>
+      <div class="toolbar">
+        <label class="search"><span aria-hidden="true">⌕</span><span class="sr-only">جست‌وجو در پروژه‌ها</span><input id="search" type="search" placeholder="جست‌وجو در پروژه‌ها..." autocomplete="off"></label>
+        <div class="filters" role="group" aria-label="دسته‌بندی پروژه‌ها">
+          <button class="filter active" data-filter="all" aria-pressed="true">همه</button>
+          <button class="filter" data-filter="science" aria-pressed="false">علوم</button>
+          <button class="filter" data-filter="technology" aria-pressed="false">فناوری</button>
+          <button class="filter" data-filter="art" aria-pressed="false">هنر</button>
+          <button class="filter" data-filter="environment" aria-pressed="false">محیط‌زیست</button>
+        </div>
+      </div>
+      <p class="count" id="count" aria-live="polite"></p>
+      <div class="grid" id="project-grid"></div>
+      <p class="empty" id="empty" hidden>پروژه‌ای پیدا نشد. عبارت دیگری را امتحان کنید.</p>
+    </section>
+
+    <section class="about" id="about">
+      <div class="idea" aria-hidden="true">💡</div>
+      <div><p class="eyebrow">یادگیری را با هم جشن بگیریم</p><h2>هر پروژه، یک راه تازه برای دیدن دنیاست.</h2><p>این نمایشگاه برای به‌اشتراک‌گذاشتن تلاش‌ها و ایده‌های دانش‌آموزان ساخته شده است. ببینید، الهام بگیرید و کنجکاوی‌تان را دنبال کنید.</p></div>
+      <a href="#projects" aria-label="رفتن به گالری پروژه‌ها">←</a>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">✳</span> پروژه‌خانه</a><p>ساخته‌شده برای یادگیری، خلاقیت و کشف‌های تازه.</p><span>نمایشگاه مدرسه</span></footer>
+
+  <dialog id="project-dialog" aria-labelledby="dialog-title">
+    <button class="close" id="dialog-close" aria-label="بستن">×</button>
+    <div class="dialog-icon" id="dialog-icon" aria-hidden="true"></div>
+    <p class="eyebrow" id="dialog-category"></p>
+    <h2 id="dialog-title"></h2>
+    <p class="meta" id="dialog-meta"></p>
+    <p class="description" id="dialog-description"></p>
+    <a class="button" id="dialog-link" hidden>باز کردن پروژه ↗</a>
+    <p class="demo" id="demo-note" hidden>این کارت نمونه است؛ اطلاعاتش را در فایل <code>projects.js</code> جایگزین کنید.</p>
+  </dialog>
+</body>
+</html>
